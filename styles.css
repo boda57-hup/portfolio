@@ -25,7 +25,9 @@ a{color:inherit; text-decoration:none}
   background:linear-gradient(180deg,rgba(6,10,25,.86),rgba(6,10,25,.45));
   border-bottom:1px solid rgba(33,74,103,.45)}
 .top-inner{display:flex; align-items:center; gap:24px; height:66px}
-.mark{font-family:"Anton",sans-serif; font-size:23px; letter-spacing:.16em; color:var(--hi2); text-transform:lowercase}
+.mark{display:inline-flex; align-items:center; gap:10px; font-family:"Anton",sans-serif; font-size:21px;
+  letter-spacing:.16em; color:var(--hi2); text-transform:lowercase}
+.mark .logo{height:30px; width:auto; flex:none}
 .nav{display:flex; gap:22px; margin-inline-start:auto; font-size:14px; color:var(--muted)}
 .nav a{transition:color .2s}
 .nav a:hover{color:var(--hi)}
@@ -193,6 +195,8 @@ a{color:inherit; text-decoration:none}
   .skill-groups{grid-template-columns:1fr}
   .reels{grid-template-columns:repeat(2,minmax(0,1fr))}
   .nav{display:none}
+  .mark{font-size:19px; gap:8px}
+  .mark .logo{height:26px}
   .top-inner{justify-content:space-between}
   .lang{margin-inline-start:0}
 }
