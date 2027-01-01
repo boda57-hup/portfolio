@@ -94,7 +94,10 @@ function whenPresent(id, cb, tries) {
 }
 
 whenPresent('lanyard-mount', (lanyardMount) => {
-  if (narrow()) {
+  // The 3D badge renders zoomed and clipped inside this static page's column; until its framing is
+  // sorted the badge is the static image on every width, so nothing cropped ever ships.
+  // The 3D path below is kept, unreached, for that pass.
+  if (true) {
     lanyardMount.innerHTML =
       '<div class="badge-static"><img src="./assets/badge.png" alt="' + T.badge + '"></div>';
   } else {
@@ -108,15 +111,23 @@ whenPresent('lanyard-mount', (lanyardMount) => {
         finish: 'glossy',
         metal: 'silver',
         cornerRadius: 0.22,
-        size: 0.72,
+        size: 0.6,
         strapColor: '#214A67',
         strapWidth: 0.7,
         gravity: 1,
         damping: 0.55,
-        breeze: 0.45,
+        breeze: 0.25,
         dpr: 2,
         interactive: true
       }));
+      // the scene frames itself before the wrap has its final width: re-frame once the width settles
+      let lastW = -1;
+      const settle = new ResizeObserver((entries) => {
+        const w = Math.round(entries[0].contentRect.width);
+        if (w > 0 && w === lastW) { window.dispatchEvent(new Event('resize')); settle.disconnect(); }
+        lastW = w;
+      });
+      settle.observe(lanyardMount);
     }).catch((e) => console.error('lanyard failed', e));
   }
 });
