@@ -37,7 +37,7 @@
 }
 .hero-aurora{position:absolute;inset-inline:0;top:-8%;height:min(82vh,760px);z-index:0;opacity:.85;pointer-events:none}
 .hero-card{justify-self:center;width:min(330px,80vw)}
-.lanyard-wrap{position:relative;height:clamp(320px,40vw,460px);border-radius:20px;overflow:hidden;background:radial-gradient(120% 78% at 50% 0%,#214a6780,#01192d00 72%)}
+.lanyard-wrap{position:relative;height:auto;border-radius:20px;overflow:visible;background:none}
 .hero-aurora-static{position:absolute;top:0;right:0;bottom:0;left:0;background:radial-gradient(120% 82% at 76% 10%,rgba(132,173,211,.5),transparent 62%),radial-gradient(92% 72% at 16% 32%,rgba(33,74,103,.9),transparent 72%),linear-gradient(180deg,#214a67,#01192d 58%,#001528)}
 .badge-static{display:grid;place-items:center;width:100%;height:100%;padding:18px}
 .badge-static img{width:min(80%,320px);border-radius:14px;box-shadow:0 26px 60px -26px #000000d9,0 0 0 1px #adcff02e;animation:badge-float 7s ease-in-out infinite}
