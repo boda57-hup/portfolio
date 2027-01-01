@@ -177,5 +177,6 @@
 
 /* static badge fills its column, wrap shrinks to the badge's own aspect */
 .badge-static{padding:0;display:block;width:100%;height:auto}
+.badge-static{height:auto;place-items:unset}
 .badge-static img{width:100%;max-width:100%;height:auto;border-radius:16px;animation:none;box-shadow:0 26px 60px -26px #000000d9,0 0 0 1px #adcff02e}
 @media (max-width:900px){.about-inner > .lanyard-wrap{order:-1;margin-bottom:6px}}
