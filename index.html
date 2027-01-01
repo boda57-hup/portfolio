@@ -13,6 +13,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Cairo:wght@300;400;600;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./styles.css">
+<link rel="stylesheet" href="./effects.css">
 <link rel="icon" href="./favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon-16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png">
@@ -31,7 +32,8 @@
 
 <main id="top">
   <section class="hero">
-    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-aurora-static" aria-hidden="true"></div>
+    <div class="hero-aurora" id="aurora-mount" aria-hidden="true"></div>
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <span class="chip">مصر · مبرمج واجهات أمامية ومونتير فيديو</span>
@@ -43,7 +45,7 @@
           <a class="btn btn-ghost" href="#work">شوف الشغل</a>
         </div>
       </div>
-      <div class="hero-card">
+      <div class="hero-card" id="hero-card-mount">
         <div class="pcard">
           <div class="pcard-photo"><img src="./assets/profile.jpg" alt="عبد الله عادل"></div>
           <div class="pcard-meta">
@@ -69,8 +71,8 @@
         <h2 class="sec-title">من أنا</h2>
       </header>
       <div class="about-panel">
-        <div class="about-copy"><p>أنا عبد الله عادل، والناس بتعرفني باسم جافو. مبرمج واجهات أمامية ومونتير فيديو، من مصر.</p><p>بدأت بحب الاختراع قبل الكمبيوتر. كنت أركّب أي حاجة بإيدي وأشغّلها بنفسي، وده اللي ودّاني للأنظمة المدمجة، وبعدها لنظم المعلومات الإدارية. البرمجة اتعلمتها بنفسي جنب الدراسة.</p><p>دلوقتي أبني المواقع والمنصات من أول الفكرة لآخر سطر كود، وأشتغل على المونتاج جنب البرمجة: ترتيب، جرافيك، تصحيح ألوان، وتسليم جاهز للنشر.</p><p>أكبر مشروع بنيته من الصفر هو منصة دار الشريعة والقرآن مع عبد الرحمن بن طراد، وأنا مسؤول فيها عن التصميم والبرمجة. وقبلها بنيت واجهة متجر Coffee Curve لمحمصة قهوة سعودية على منصة سلة، ونظام إدارة جودة لمصنع خفّض المشاكل المتكررة بنحو 20%.</p><p>وبتعلّم حاليًا AI Automation، وبشارك اللي بتعلمه.</p></div>
-        <div class="stats"><div class="stat"><span class="stat-n">3+</span><span class="stat-l">مشاريع مبنية</span></div><div class="stat"><span class="stat-n">14</span><span class="stat-l">تقنية بأشتغل بيها</span></div><div class="stat"><span class="stat-n">2</span><span class="stat-l">لغتان: عربي وإنجليزي</span></div></div>
+        <div class="about-copy"><p>أنا عبد الله عادل، والناس بتعرفني باسم جافو. مبرمج واجهات أمامية ومونتير فيديو، من مصر.</p><p>بدأت بحب الاختراع قبل الكمبيوتر. كنت أركّب أي حاجة بإيدي وأشغّلها بنفسي، وده اللي ودّاني للأنظمة المدمجة، وبعدها لنظم المعلومات الإدارية. البرمجة اتعلمتها بنفسي جنب الدراسة.</p><p>دلوقتي أبني المواقع والمنصات من أول الفكرة لآخر سطر كود، وأشتغل على المونتاج جنب البرمجة: ترتيب، جرافيك، تصحيح ألوان، وتسليم جاهز للنشر.</p><p>أكبر مشروع بنيته من الصفر هو منصة دار الشريعة والقرآن مع عبد الرحمن بن طراد، وأنا مسؤول فيها عن التصميم والبرمجة. وقبلها بنيت واجهة متجر Coffee Curve لمحمصة قهوة سعودية على منصة سلة، ونظام إدارة جودة لمصنع خفّض المشاكل المتكررة بنحو 20%.</p><p>وبتعلّم حاليًا AI Automation، وبشارك اللي بتعلمه.</p><div class="stats"><div class="stat"><span class="stat-n">3+</span><span class="stat-l">مشاريع مبنية</span></div><div class="stat"><span class="stat-n">14</span><span class="stat-l">تقنية بأشتغل بيها</span></div><div class="stat"><span class="stat-n">2</span><span class="stat-l">لغتان: عربي وإنجليزي</span></div></div></div>
+        <div class="lanyard-wrap" id="lanyard-mount"></div>
       </div>
     </div>
   </section>
@@ -234,5 +236,7 @@
     <span class="foot-line">عبد الله عادل · 2027</span>
   </div>
 </footer>
+<div id="dock-mount" class="dock-wrap dock-wrap--tucked"></div>
+<script type="module" src="./assets/effects.js"></script>
 </body>
 </html>

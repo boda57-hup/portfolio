@@ -13,6 +13,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Cairo:wght@300;400;600;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./styles.css">
+<link rel="stylesheet" href="./effects.css">
 <link rel="icon" href="./favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon-16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png">
@@ -31,7 +32,8 @@
 
 <main id="top">
   <section class="hero">
-    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-aurora-static" aria-hidden="true"></div>
+    <div class="hero-aurora" id="aurora-mount" aria-hidden="true"></div>
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <span class="chip">Egypt · Front-end developer &amp; video editor</span>
@@ -43,7 +45,7 @@
           <a class="btn btn-ghost" href="#work">See the work</a>
         </div>
       </div>
-      <div class="hero-card">
+      <div class="hero-card" id="hero-card-mount">
         <div class="pcard">
           <div class="pcard-photo"><img src="./assets/profile.jpg" alt="Abdallah Adel"></div>
           <div class="pcard-meta">
@@ -69,8 +71,8 @@
         <h2 class="sec-title">About</h2>
       </header>
       <div class="about-panel">
-        <div class="about-copy"><p>I&#x27;m Abdallah Adel, known as Javo. A front-end developer and video editor, based in Egypt.</p><p>I started out building things by hand before I ever worked on a computer: I would put something together and get it running myself. That led me to embedded systems, then to studying management information systems. I taught myself programming alongside it.</p><p>Today I build sites and platforms from the first idea to the last line of code, and I edit video alongside it: assembly, graphics, colour correction, delivered ready to publish.</p><p>My biggest project, built from scratch, is Dar Elshariaa wal Quran with Abdelrahman bin Trad: the design and the code are mine. Before that I built the storefront for Coffee Curve, a Saudi coffee roastery, on Salla, and a quality-management system for a factory that cut recurring problems by about 20%.</p><p>Right now I&#x27;m learning AI automation, and sharing what I learn.</p></div>
-        <div class="stats"><div class="stat"><span class="stat-n">3+</span><span class="stat-l">Projects built</span></div><div class="stat"><span class="stat-n">14</span><span class="stat-l">Tools in daily use</span></div><div class="stat"><span class="stat-n">2</span><span class="stat-l">Languages: Arabic &amp; English</span></div></div>
+        <div class="about-copy"><p>I&#x27;m Abdallah Adel, known as Javo. A front-end developer and video editor, based in Egypt.</p><p>I started out building things by hand before I ever worked on a computer: I would put something together and get it running myself. That led me to embedded systems, then to studying management information systems. I taught myself programming alongside it.</p><p>Today I build sites and platforms from the first idea to the last line of code, and I edit video alongside it: assembly, graphics, colour correction, delivered ready to publish.</p><p>My biggest project, built from scratch, is Dar Elshariaa wal Quran with Abdelrahman bin Trad: the design and the code are mine. Before that I built the storefront for Coffee Curve, a Saudi coffee roastery, on Salla, and a quality-management system for a factory that cut recurring problems by about 20%.</p><p>Right now I&#x27;m learning AI automation, and sharing what I learn.</p><div class="stats"><div class="stat"><span class="stat-n">3+</span><span class="stat-l">Projects built</span></div><div class="stat"><span class="stat-n">14</span><span class="stat-l">Tools in daily use</span></div><div class="stat"><span class="stat-n">2</span><span class="stat-l">Languages: Arabic &amp; English</span></div></div></div>
+        <div class="lanyard-wrap" id="lanyard-mount"></div>
       </div>
     </div>
   </section>
@@ -234,5 +236,7 @@
     <span class="foot-line">Abdallah Adel · 2027</span>
   </div>
 </footer>
+<div id="dock-mount" class="dock-wrap dock-wrap--tucked"></div>
+<script type="module" src="./assets/effects.js"></script>
 </body>
 </html>
